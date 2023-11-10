@@ -5,20 +5,20 @@ Rich(振华）, Teri（赵梅），船长，李萌，OE，何凡，招文桃， 
 
 ### 1. 新人自我介绍
 
- 2. SIG 工作方式
+    2. SIG 工作方式
 
 
 ### **1.** Review on-going projects
 
-  1. 完成翻译 [人工智能时代的10项必备技能](https://mp.weixin.qq.com/s/h-V6Ra-r8Iy-iGSwGcTUbA)
+   完成翻译 [人工智能时代的10项必备技能](https://mp.weixin.qq.com/s/h-V6Ra-r8Iy-iGSwGcTUbA)
      翻译： 王永雷
      校对： 周冉
    
 ### **2.** Fabric Doc Translation
 
-  1. 已经完成检查，准备向上游merge。
+    已经完成检查，准备向上游merge。
 
-### **3.** Suggestions
+### **3.** Suggestions -- 下次会议继续讨论
 
   1. 讨论 SIG 章程 [章程讨论issue](https://github.com/lfapac-open-source-evangelist/translation/issues/367)
 
@@ -41,4 +41,4 @@ Rich(振华）, Teri（赵梅），船长，李萌，OE，何凡，招文桃， 
       5) 正在翻译的内容。。。
       6）LF APAC公众号增加译道师链接？
 
-  3. 例会改为每月一次。
+   b. 例会改为每月一次。
